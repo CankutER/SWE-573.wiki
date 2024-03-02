@@ -33,3 +33,7 @@ This wiki page is prepared to document the functional requirements of the Commun
 * F29: The system shall give most liked or upvoted posts priority in terms of order of display in a community's main page.
 * F30: The system shall allow a "Creator" and an "Owner" to put tags or labels on the community they are responsible for.
 * F31: The system shall be able to recommend communities to a "User" based on the tags of the communities the "User" is already subscribed.
+* F32: The system shall allow for to make communities private.
+* F33: The system shall only allow "Creator" to make a community private, either at creation or afterwards.
+* F34: The system shall allow recruitment of a new "User" to a private community only via invitation.
+* F35: The system shall allow any "User" of a private community to send invitation to another "User".

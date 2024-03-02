@@ -10,7 +10,7 @@ This wiki page is prepared to document the functional requirements of the Commun
 * F6: The system shall have no limit for the amount of data fields defined in a schema.
 * F7: The system shall have mechanisms to create, update and delete schemas after a community has been created.
 * F8: The system shall enforce users to choose a schema specifically created for the community they interact with before making a post.
-* F9: The system shall have "Owner", "Creator", "Moderator" and "User" roles.
+* F9: The system shall have "Owner", "Creator", "Moderator" and "User" roles, where "User" is a global default role and overwritten by the other roles inside a community as long as any other role than "User" is given. 
 * F10: The system shall assign only one "Creator" to each community, which shall be the user who initially creates the community.
 * F11: The system shall not allow changing the "Creator" of a community after creation.
 * F12: The system shall allow the "Creator" to promote and demote "User"s to "Owner" and from "Owner".
@@ -20,3 +20,16 @@ This wiki page is prepared to document the functional requirements of the Commun
 * F16: The system shall allow a "Moderator" to edit/delete a post of another "User".
 * F17: The system shall allow a "User" to report a post.
 * F18: The system shall allow a "User" to report a "Moderator".
+* F19: The system shall provide a profile page for each "User".
+* F20: The system shall allow a "User" to have an avatar, description and a username.
+* F21: The system shall allow a "User" to create/update/delete all identity information(avatar, description, username, email, password etc.) on the profile page.
+* F22: The system shall allow a "User" to see all communities subscribed and roles assigned in those communities as a list on the profile page.
+* F23: The system shall allow a "User" to manage community subscriptions (leave community, demote self etc.) on the profile page.
+* F24: The system shall not allow direct messaging between "User"s.
+* F25: The system shall allow a "User" to view other "User"s' avatar, description and community subscriptions on their profile page.
+* F26: The system shall allow a "User" to like or upvote a post.
+* F27: The system shall allow a "User" to comment on a post.
+* F28: The system shall provide an authentication mechanism.
+* F29: The system shall give most liked or upvoted posts priority in terms of order of display in a community's main page.
+* F30: The system shall allow a "Creator" and an "Owner" to put tags or labels on the community they are responsible for.
+* F31: The system shall be able to recommend communities to a "User" based on the tags of the communities the "User" is already subscribed.

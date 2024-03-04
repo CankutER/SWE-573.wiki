@@ -37,6 +37,7 @@ This wiki page is prepared to document the functional requirements of the Commun
 * F33: The system shall only allow "Creator" to make a community private, either at creation or afterwards.
 * F34: The system shall allow recruitment of a new "User" to a private community only via invitation.
 * F35: The system shall allow any "User" of a private community to send invitation to another "User".
+* F36: The system shall provide search mechanisms for finding communities and posts in communities.
 
 ## High Level Mocks for "Creator" and "User" Use Cases
 ![Mocks for High Level Use Cases](https://github.com/CankutER/SWE-573/blob/main/Deliverables/swe_573_req_mocks.drawio.png)

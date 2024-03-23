@@ -2,11 +2,11 @@
 This wiki page is prepared to document the functional requirements of the Community Information Management System, elicitation work of which has been discussed [in this issue.](https://github.com/CankutER/SWE-573/issues/2). Additionally, this Wiki page has been created to address the task described [in the issue here](https://github.com/CankutER/SWE-573/issues/3), where necessary information to be presented in this Wiki page is given.
 
 ## Glossary
-Guest: Visiter that have not been authenticated.\n
-User: Default role for a visiter that have been authenticated.\n
-Creator: Role assigned for a community to a User who created that community.\n
-Owner: Role assigned by Creator to a User within a community.\n
-Moderator: Role assigned by Creator or Owner to a User within a community.\n
+Guest: Visiter that have not been authenticated.<br>
+User: Default role for a visiter that have been authenticated.<br>
+Creator: Role assigned for a community to a User who created that community.<br>
+Owner: Role assigned by Creator to a User within a community.<br>
+Moderator: Role assigned by Creator or Owner to a User within a community.<br>
 Post Template/Schema: Prescribed structure for data composed of data fields. Describes the format for information to be shared in a community.
 
 ## Functional Requirements

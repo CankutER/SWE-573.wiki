@@ -1,0 +1,8 @@
+* Release url: [https://github.com/CankutER/SWE-573/releases/tag/v0.9](https://github.com/CankutER/SWE-573/releases/tag/v0.9)
+* Repository: [https://github.com/CankutER/SWE-573](https://github.com/CankutER/SWE-573)
+* Final Report: [https://github.com/CankutER/SWE-573/tree/main/Deliverables/Final%20Report](https://github.com/CankutER/SWE-573/tree/main/Deliverables/Final%20Report)
+* Requirement Specification: [https://github.com/CankutER/SWE-573/wiki/Requirements-for-Community-Information-Management-System](https://github.com/CankutER/SWE-573/wiki/Requirements-for-Community-Information-Management-System)
+* Design Documents: [https://github.com/CankutER/SWE-573/wiki/Design-Diagrams-for-Community-Information-Management-System](https://github.com/CankutER/SWE-573/wiki/Design-Diagrams-for-Community-Information-Management-System)
+* Database Design Document: [https://github.com/CankutER/SWE-573/wiki/Database-Design-and-ER-Diagrams](https://github.com/CankutER/SWE-573/wiki/Database-Design-and-ER-Diagrams)
+* Backend Code(v0.9): [https://github.com/CankutER/SWE-573/tree/v0.9/Communitter](https://github.com/CankutER/SWE-573/tree/v0.9/Communitter)
+* Frontend Code(v0.9): [https://github.com/CankutER/SWE-573/tree/v0.9/communitter-frontend](https://github.com/CankutER/SWE-573/tree/v0.9/communitter-frontend)

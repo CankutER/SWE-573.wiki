@@ -2,6 +2,7 @@
 * Repository: [https://github.com/CankutER/SWE-573](https://github.com/CankutER/SWE-573)
 * Repository(v0.9): [https://github.com/CankutER/SWE-573/tree/v0.9](https://github.com/CankutER/SWE-573/tree/v0.9)
 * Final Report: [https://github.com/CankutER/SWE-573/tree/main/Deliverables/Final%20Report](https://github.com/CankutER/SWE-573/tree/main/Deliverables/Final%20Report)
+* Demo Video URL: [https://cloud-project-cankut.s3.eu-central-1.amazonaws.com/SWE-573-Final-Recording.mov](https://cloud-project-cankut.s3.eu-central-1.amazonaws.com/SWE-573-Final-Recording.mov)
 * Requirement Specification: [https://github.com/CankutER/SWE-573/wiki/Requirements-for-Community-Information-Management-System](https://github.com/CankutER/SWE-573/wiki/Requirements-for-Community-Information-Management-System)
 * Design Documents: [https://github.com/CankutER/SWE-573/wiki/Design-Diagrams-for-Community-Information-Management-System](https://github.com/CankutER/SWE-573/wiki/Design-Diagrams-for-Community-Information-Management-System)
 * Database Design Document: [https://github.com/CankutER/SWE-573/wiki/Database-Design-and-ER-Diagrams](https://github.com/CankutER/SWE-573/wiki/Database-Design-and-ER-Diagrams)
